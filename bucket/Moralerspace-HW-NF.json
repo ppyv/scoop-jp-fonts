@@ -5,6 +5,10 @@
     "license": "OFL-1.1",
     "url": "https://github.com/yuru7/moralerspace/releases/download/v1.1.0/MoralerspaceHWNF_v1.1.0.zip",
     "hash": "b4518ceede759315cbe45ed2249a38595f023ac6ed43edf20b570e7d8090baa6",
+    "notes":[
+        "With Nerd Fonts version is now deprecated.",
+        "Use base version. See https://github.com/yuru7/moralerspace/releases/tag/v2.0.0"
+    ],
     "extract_dir": "MoralerspaceHWNF_v1.1.0",
     "installer": {
         "script": [
